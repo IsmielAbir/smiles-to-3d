@@ -14,3 +14,7 @@ Enter something like `aspirin`, `C9H8O4`, or `CC(=O)OC1=CC=CC=C1C(=O)O` and get 
 ## Tech stack
 
 Flask · RDKit · SQLAlchemy (SQLite) · 3Dmol.js
+
+## Screenshots
+
+![smiles-to-3d screenshot](https://raw.githubusercontent.com/IsmielAbir/smiles-to-3d/main/image_1_black.PNG)
