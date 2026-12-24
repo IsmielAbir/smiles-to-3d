@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+smiles3d.db
+smiles3d.db-journal
+smiles3d.db-wal
+smiles3d.db-shm
+*.log
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
