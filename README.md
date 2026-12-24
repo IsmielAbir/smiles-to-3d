@@ -17,4 +17,5 @@ Flask · RDKit · SQLAlchemy (SQLite) · 3Dmol.js
 
 ## Screenshots
 
-![smiles-to-3d screenshot](https://raw.githubusercontent.com/IsmielAbir/smiles-to-3d/main/image_1_black.PNG)
+![smiles-to-3d screenshot (dark)](https://raw.githubusercontent.com/IsmielAbir/smiles-to-3d/main/image_1_black.PNG)
+![smiles-to-3d screenshot (light)](https://raw.githubusercontent.com/IsmielAbir/smiles-to-3d/main/image_1_white.PNG)
